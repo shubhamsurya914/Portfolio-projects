@@ -1,0 +1,42 @@
+.list-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.list {
+  display: flex;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+.list img {
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+
+.p_1 {
+  list-style: none;
+  font-size: 17px;
+  color: rgb(25, 41, 58);
+  margin-left: 12px;
+  user-select: none;
+  cursor: pointer;
+}
+
+.del {
+  width: 20px;
+  height: 20px;
+}
+
+.p_2 {
+  list-style: none;
+  font-size: 17px;
+  color: rgb(25, 41, 58);
+  margin-left: 12px;
+  user-select: none;
+  cursor: pointer;
+  text-decoration: line-through;
+}
